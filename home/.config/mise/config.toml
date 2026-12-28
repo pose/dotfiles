@@ -1,0 +1,5 @@
+[settings]
+minimum_release_age = "7d"
+locked_verify_provenance = true
+paranoid = true
+disable_backends = ["asdf"]
